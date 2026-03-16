@@ -7,14 +7,23 @@
     <link rel="stylesheet" href="style.css" /> 
     <script src="cp_1.js" defer> </script>
 </head> 
-<body>
+<body> 
+    <h1> Feedback Form</h1> 
+    <div class="form-group"> 
+        <div class="tooltip" id="tip-name"> 
+            User name has to be at least 8 characters long. <br>
+            Email must contain one @.  <br>
+            All fields must be filled out in order to submit. <br>
+        </div> <br>
+        <input type="hidden" id="input-name" placeholder="hello">
+    </div>
     <form action="" > 
         <label for="userName">User Name:</label> <br>
-        <input type="text" id="userName" name="userName"> <br>
+        <input type="text" id="userName" name="userName" required> <br>
         <label for="email">Email:</label> <br>
-        <input type="text" id="email" name="email"> <br>
+        <input type="email" id="email" name="email" required> <br>
         <label for="comments">Comments:</label> <br>
-        <textarea type="text" id="comments" name="comments"> </textarea> <br>
+        <textarea type="text" id="comments" name="comments" required> </textarea> <br>
         <button type="submit" id="submit" name="submit">Submit</button> <br>
     </form>
 </body>
