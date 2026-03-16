@@ -16,15 +16,17 @@
             All fields must be filled out in order to submit. <br>
         </div> <br>
         <input type="hidden" id="input-name" placeholder="hello">
-    </div>
+    </div> 
     <form action="" > 
         <label for="userName">User Name:</label> <br>
         <input type="text" id="userName" name="userName" required> <br>
         <label for="email">Email:</label> <br>
         <input type="email" id="email" name="email" required> <br>
+    <div class="form-group">
         <label for="comments">Comments:</label> <br>
-        <textarea type="text" id="comments" name="comments" required> </textarea> <br>
-        <button type="submit" id="submit" name="submit">Submit</button> <br>
-    </form>
+        <textarea id="comments" name="comments" required></textarea>
+        <span class="char-count">0 characters</span>
+        <span class="error" id="error-comments"></span>   
+    </div>
 </body>
 </html>
